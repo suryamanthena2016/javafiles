@@ -1,0 +1,28 @@
+   frontend:  html,css,js,react.angular
+   backend:java/python/mern/php/.net
+   database:mysql,oracle,mangodb,postgresql....32
+
+     database:
+           Data:   information[number,string,png,...]
+      database:A collection of information stored in standard structure.
+      Table:
+           A collection of rows and cols.       
+          A collection of tables is called "db"
+            
+        college [db]
+                
+               Student,Profs,Courses,
+        Company [db]
+        Emps,Depts,Loan....
+             Student
+     id    sname      marks   email    column or attribute or field
+           1      raju       400     sury@gmail.com --record tuple
+           2      nani     300      nani@gmail.com
+               4*2
+         database softwares:
+          1)Dbms
+           2)Rdbms
+            Oracle,Sql server,Mysql[open source],mangodb,posgressql,...
+
+     MySQL
+       8.4.3
